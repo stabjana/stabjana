@@ -1,10 +1,10 @@
 ### Stefanie Jana :wave:
 
-Hi, I’m Steffi, a former archaeologist and now a full-stack developer. Currently, I am working on Marbly, an event management app with my team. I am a co-founder, taking care of product strategy, operations, growth, and marketing, as well as all things people related, from partnerships and sales to team coordination.
-Before that, after I finished my studies at Business College Helsinki I worked in an internship at Nutriliser, where the team built an MVP for a food app using React Native, Python and Supabase. 
+Hi, I’m Steffi, a former archaeologist and now a full-stack developer. Currently, I am working on Marbly, an event management app with my team. I am a co-founder, taking care of product strategy, operations, growth, and marketing, as well as all things people related, from partnerships and sales to team coordination.  
+Before that, after I finished my studies at Business College Helsinki I worked in an internship at Nutriliser, where the team built an MVP for a food app using React Native, Python and Supabase.   
 I love learning, building things and working with people.  
 🐈 🦄
-
+  
 Here on my GitHub you can find my study and hobby projects, group work, our final internship project built together with **con2** and some hobby projects. Everything else is in private repos.
 
 ---
